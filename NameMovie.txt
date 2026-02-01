@@ -1,0 +1,7 @@
+The Shawshank Redemption = 8.5
+The Dark Knight = 4.5
+Inception = 2.6
+Pulp Fiction = 4.9
+The Godfather = 10
+The Lord of the Rings = 2.3
+The Matrix = 6.1
